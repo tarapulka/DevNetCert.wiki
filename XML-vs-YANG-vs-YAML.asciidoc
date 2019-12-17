@@ -10,3 +10,9 @@ XML code:
 
 XML provides structure to those data fields. XML doesn't do anything with the data. It just provides structure and consistency.
 
+The main structure of an XML document is tree-like. The tree consists of different types of nodes:
+* document node
+* elements
+* data
+* processing instructions
+* comments

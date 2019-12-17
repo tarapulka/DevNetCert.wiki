@@ -1,5 +1,5 @@
 1. Software Development and Design
-1. 1. 1. Compare data formats (XML, JSON, YAML)
+1. 1.  Compare data formats (XML, JSON, YAML)
 1. 1. 1. Describe parsing of common data format (XML, JSON, YAML) to Python data structures
 1. 1. 1. Describe the concepts of test-driven development
 1. 1. 1. Compare software development methods (agile, lean, waterfall)

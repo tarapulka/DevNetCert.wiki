@@ -1,5 +1,5 @@
 # Software Development and Design
-## "Compare data formats XML, JSON, YAML":https://github.com/tarapulka/DevNetCert/wiki/XML-vs-YANG-vs/_edit
+## "Compare data formats XML, JSON, YAML":https://github.com/tarapulka/DevNetCert/wiki/XML-vs-YANG-vs/
 ## Describe parsing of common data format (XML, JSON, YAML) to Python data structures
 ## Describe the concepts of test-driven development
 ## Compare software development methods (agile, lean, waterfall)

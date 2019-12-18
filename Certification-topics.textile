@@ -4,7 +4,7 @@
 ## Describe the concepts of test-driven development
 ## Compare software development methods (agile, lean, waterfall)
 ## Explain the benefits of organizing code into methods/ functions, classes, and modules
-## "Identify the advantages of common design patterns (MVC and Observer)":https://github.com/tarapulka/DevNetCert/wiki/Identify-the-advantages-of-common-design-patterns-(MVC-and-Observer)
+## "Identify the advantages of common design patterns -MVC and Observer":https://github.com/tarapulka/DevNetCert/wiki/Identify-the-advantages-of-common-design-patterns-(MVC-and-Observer)
 ## Explain the advantages of version control
 ## Utilize common version control operations with Git:
 ###  Clone

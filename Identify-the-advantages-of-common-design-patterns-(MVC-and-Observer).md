@@ -36,5 +36,17 @@ The observer pattern
 This makes subject and observers loosely coupled. Subject and observers have no explicit knowledge of each other. Observers can be added and removed independently at run-time.
 This notification-registration interaction is also known as publish-subscribe.
 
+### Advantages of Observer pattern:
+
+* It supports the principle of loose coupling between objects that interact with each other
+* It allows sending data to other objects effectively without any change in the Subject or Observer classes
+* Observers can be added/removed at any point in time
+
+### Disadvantages of the Observer pattern:
+
+* The Observer interface has to be implemented by _ConcreteObserver_, which involves inheritance. There is no option for composition, as the Observer interface can be instantiated.
+* If not correctly implemented, the Observer can add complexity and lead to inadvertent performance issues.
+* In software application, notifications can, at times, be undependable and result in race conditions or inconsistency.
+
 
 

@@ -14,7 +14,6 @@
 ###  Branch
 ###  Merge and handling conflicts
 ###  diff
-
 # Understanding and Using APIs
 ## Construct a REST API request to accomplish a task given API documentation
 ## Describe common usage patterns related to webhooks

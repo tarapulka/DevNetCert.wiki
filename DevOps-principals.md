@@ -19,3 +19,8 @@ The DevOps movement is based on three axes:
 These phases are carried out cyclically and iteratively throughout the life of the project.
 * **Tools**: the tools used must be usable and exploitable by all members. Developers need to integrate with monitoring tools used by Ops teams to detect performance problems as early as possible and with security tools provided by Ops to protect access to various resources. Ops, on the other hand, must automate the creation and updating of the infrastructure and integrate the code into a code manager; this is called **Infrastructure as Code**. 
 
+The benefits:
+* Better collaboration and communication in teams, which has a human and social impact within the company.
+* Shorter lead times to production, resulting in better performance and end user satisfaction.
+* Reduced infrastructure costs with IaC.
+* Significant time saved with iterative cycles that reduce application errors and automation tools that reduce manual tasks, so teams focus more on developing new functionalities with added business value.

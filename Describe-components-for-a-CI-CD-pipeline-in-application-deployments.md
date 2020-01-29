@@ -6,6 +6,13 @@ CI contains two parts:
   * **Build** the application package—compilation, file transformation, and so on.
   * Perform unit **tests** (with code coverage).
 
+Once continuous integration has been successfully completed, the next step is to deploy the application automatically in one or more non-production environments, which is called **staging**. This process is called **continuous delivery** (CD).
+
+CD aims to test the entire application with all of its dependencies.
+
+
+
+
 ![CI/CD Pipelines](https://github.com/tarapulka/DevNetCert/blob/master/Images/CDpipeline.png)
 
 

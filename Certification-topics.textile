@@ -51,7 +51,7 @@
 ## Explain how firewall, DNS, load balancers, and reverse proxy in application deployment
 ## Describe top OWASP threats (such as XSS, SQL injections, and CSRF)
 ## Utilize Bash commands (file management, directory navigation, and environmental variables)
-## Identify the principles of DevOps practices
+## "Identify the principles of DevOps practices":https://github.com/tarapulka/DevNetCert/wiki/DevOps-principals
 # Infrastructure and Automation
 ## Describe the value of model driven programmability for infrastructure automation
 ## Compare controller-level to device-level management

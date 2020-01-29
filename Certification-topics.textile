@@ -56,7 +56,7 @@
 ## Describe the value of model driven programmability for infrastructure automation
 ## Compare controller-level to device-level management
 ## Describe the use and roles of network simulation and test tools (such as VIRL and pyATS)
-## Describe the components and benefits of CI/CD pipeline in infrastructure automation
+## "Describe the components and benefits of CI/CD pipeline in infrastructure automation":https://github.com/tarapulka/DevNetCert/wiki/Describe-components-for-a-CI-CD-pipeline-in-application-deployments
 ## Describe principles of infrastructure as code
 ## Describe the capabilities of automation tools such as Ansible, Puppet, Chef, and Cisco NSO
 ## Identify the workflow being automated by a Python script that uses Cisco APIs including ACI, Meraki, Cisco DNA Center, or RESTCONF

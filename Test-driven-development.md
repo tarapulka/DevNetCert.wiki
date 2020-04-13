@@ -1,4 +1,11 @@
-_**Test-driven development**_ (TDD) is a software development process that relies on the repetition of a very short development cycle. First, the developer writes an (initially failing) automated test case that defines a desired improvement or new function, then produces the minimum amount of code to pass that test, and finally refactors the new code to acceptable standards. In test-driven development, automated unit tests are written before the code is actually written. Running these tests give you fast confirmation of whether your code behaves as it should or not.
+_**Test-driven development**_ (TDD) is a software development process that relies on the repetition of a very short development cycle.
+
+* Write tests.
+* Run these tests; they must fail (code may not even compile).
+* Write source code.
+* Run all tests; they must pass.
+* Refactor the code where necessary.
+
 
 ### Benefits of Test-Driven Development
 * Writing the tests first requires you to really consider what do you want from the code.
